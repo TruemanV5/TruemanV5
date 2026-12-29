@@ -8,7 +8,6 @@ I’m a PhD student at **HKUST**, advised by [Jiaya Jia](https://jiaya.me/home).
 
 I’m a contributor to **[StarVLA](https://github.com/starVLA/starVLA)** and **[PEAR](https://github.com/mit-han-lab/pear)**. I added [UMI data collection and pretraining support](https://github.com/starVLA/starVLA/pull/442) to StarVLA and [fixed a race between concurrent file writes](https://github.com/mit-han-lab/pear/pull/42) in PEAR.
 
-I’ve also submitted pull requests to [Hermes Agent](https://github.com/NousResearch/hermes-agent/pull/173661), [LLaMA-Factory](https://github.com/hiyouga/LlamaFactory/pull/11152), [SGLang](https://github.com/sgl-project/sglang/pull/59933), [Pydantic AI](https://github.com/pydantic/pydantic-ai/pull/18890), [Harbor](https://github.com/harbor-framework/harbor/pull/4956), and [Hermes Agent Self-Evolution](https://github.com/NousResearch/hermes-agent-self-evolution/pull/612).
 
 ## Selected research
 
