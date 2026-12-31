@@ -8,19 +8,4 @@ I’m a PhD student at **HKUST**, advised by [Jiaya Jia](https://jiaya.me/home).
 
 I’m a contributor to **[StarVLA](https://github.com/starVLA/starVLA)** and **[PEAR](https://github.com/mit-han-lab/pear)**. I added [UMI data collection and pretraining support](https://github.com/starVLA/starVLA/pull/442) to StarVLA and [fixed a race between concurrent file writes](https://github.com/mit-han-lab/pear/pull/42) in PEAR.
 
-
-## Selected research
-
-**[Agentic World Modeling](https://github.com/matrix-agent/awesome-agentic-world-modeling)** · [Survey](https://arxiv.org/abs/2604.22748) · [Site](https://agentic-world-modeling.xyz/)  
-Our survey of 400+ papers asks how agents predict a single step, simulate a plan, and revise a faulty model.
-
-**[VisionDirector](https://github.com/JIA-Lab-research/VisionDirector)** · CVPR 2026 · [Paper](https://arxiv.org/abs/2512.19243)  
-A visual planner checks each image edit against the prompt. We built [LGBench](https://huggingface.co/datasets/TruemanV5/LGBench) to test it on 2,000 tasks.
-
-**[TraveLLaMA](https://github.com/JIA-Lab-research/TraveLLaMA)** · AAAI 2026 Oral · [Paper](https://arxiv.org/abs/2504.16505)  
-Our [travel assistant](https://travellama-best.github.io/) uses maps, photos, and text to answer questions about routes and timing.
-
-**[VRBench](https://github.com/OpenGVLab/VRBench)** · ICCV 2025 · [Paper](https://arxiv.org/abs/2506.10857)  
-Can a model connect events an hour apart? Our [dataset](https://huggingface.co/datasets/OpenGVLab/VRBench) tests this across 960 long videos.
-
 *My Chinese name, 褚蒙 (Chǔ Méng), sounds a little like “Trueman.”*
